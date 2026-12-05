@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miguel Govea de Siqueira Barros | Oficina Mecânica & Consertos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div>
+        <h1>Oficina Mecânica & Consertos</h1>
+        <p>Dicas de mecânica, funilaria e manutenção de veículos</p>
+      </div>
+      <button id="btnModoEscuro" onclick="alternarModoEscuro()">🌙 Modo Escuro</button>
+    </div>
+  </header>
+
+  <main class="posts-container">
+    <!-- Post 1 -->
+    <article class="card">
+      <div class="icone-post">🔧</div>
+      <h2>Meu primeiro post: Funilaria</h2>
+      <p class="autor">Por: Miguel Govea de Siqueira Barros</p>
+      <p class="texto-post">
+        Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de manutenção preventiva, funilaria e cuidados diários com seu veículo.
+      </p>
+
+      <div class="espaco-imagem">
+        <img 
+          src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80" 
+          alt="Serviço de funilaria e pintura automotiva"
+          onerror="this.src='funilaria.jpeg'"
+        >
+      </div>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">🔥 <span>0</span></button>
+      </div>
+    </article>
+
+    <!-- Post 2 -->
+    <article class="card">
+      <div class="icone-post">🛢️</div>
+      <h2>A importância da troca de óleo</h2>
+      <p class="autor">Por: Miguel Govea de Siqueira Barros</p>
+      <p class="texto-post">
+        Manter o lubrificante e os filtros em dia evita o superaquecimento e o desgaste prematuro das peças internas do motor.
+      </p>
+
+      <div class="espaco-imagem">
+        <img 
+          src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=600&q=80" 
+          alt="Manutenção e troca de óleo do motor"
+        >
+      </div>
+
+      <p class="fonte">Fonte: <a href="#">Manual Automotivo</a></p>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">🔥 <span>0</span></button>
+      </div>
+    </article>
+
+    <!-- Post 3 -->
+    <article class="card">
+      <div class="icone-post">🛞</div>
+      <h2>Revisão de freios e suspensão</h2>
+      <p class="autor">Por: Miguel Govea de Siqueira Barros</p>
+      <p class="texto-post">
+        Verificar o estado das pastilhas de freio, discos e amortecedores garante estabilidade na direção e segurança nas frenagens.
+      </p>
+
+      <div class="espaco-imagem">
+        <img 
+          src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=600&q=80" 
+          alt="Revisão de rodas e freios automotivos"
+        >
+      </div>
+
+      <p class="fonte">Fonte: <a href="#">Guia de Segurança</a></p>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">🔥 <span>0</span></button>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Oficina & Consertos — Desenvolvido por Miguel Govea de Siqueira Barros</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
